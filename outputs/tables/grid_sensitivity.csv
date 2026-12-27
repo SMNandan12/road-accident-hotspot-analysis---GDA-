@@ -1,0 +1,4 @@
+grid_size_m,total_cells,occupied_cells,empty_cells,maximum_accidents,total_accidents
+250,26003,8398,17605,27,20870
+500,6663,4166,2497,54,20870
+1000,1731,1438,293,111,20870

@@ -1,0 +1,7 @@
+metric,value
+Grid_KDE_IoU,0.3602550478214665
+Severity_KDE_IoU,0.8125
+Overall_capture_rate_percent,35.160517489218975
+Serious_fatal_capture_rate_percent,38.32164198493115
+Capture_rate_difference_percentage_points,3.1611244957121727
+Total_accidents_analysed,20870.0

@@ -3,7 +3,6 @@
 # DATASETS
 # =========================
 data/raw/
-data/processed/
 data/boundaries/
 
 # =========================
